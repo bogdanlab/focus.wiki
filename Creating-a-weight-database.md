@@ -1,6 +1,10 @@
 FOCUS aims to fine-map across all observed associations at a risk region. Ideally this will be done using many prediction models trained across a variety of tissues and assays. In order to perform efficient inference in this setting FOCUS uses a custom database to query all relevant weights at a given risk region.
 
-There are currently two ways to create a QTL-weight database for FOCUS: 1) training on individual-level data from reference panels and 2) importing from PrediXcan (FUSION is in the works). 
+There are currently two ways to create a QTL-weight database for FOCUS: 
+  1) Training on individual-level data from reference panels 
+  2) Importing from PrediXcan (FUSION is in the works). 
+
+We illustrate how to perform either import below.
 
 ### Training on individual-level data
 TBD
