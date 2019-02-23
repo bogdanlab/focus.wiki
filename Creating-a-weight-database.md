@@ -6,7 +6,7 @@ There are currently two ways to create a QTL-weight database for FOCUS: 1) train
 TBD
 
 ### Importing from PrediXcan
-Importing weights into a single FOCUS database using multiple PrediXcan databases is straightforward. The syntax to import is: 
+Importing weights into a single FOCUS database using multiple [PrediXcan databases](http://predictdb.org/) is straightforward. The syntax to import is: 
 
     focus import PREDIXCAN_DB_FILE predixcan --tissue TISSUE_TYPE --name GTEx --assay rnaseq --output DB_NAME
     
