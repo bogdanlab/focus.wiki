@@ -37,3 +37,6 @@ do
     focus import gtex_v7_${tissue}_imputed_europeans_tw_0.5_signif.db predixcan --tissue ${tissue} --name GTEx --assay rnaseq --output gtex_v7
 done
 ```
+
+### Importing from FUSION
+TBD
