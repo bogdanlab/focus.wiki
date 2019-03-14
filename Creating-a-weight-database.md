@@ -22,11 +22,6 @@ tissues=(Adipose_Subcutaneous Adipose_Visceral_Omentum Adrenal_Gland Artery_Aort
 
 n=${#tissues[@]}
 
-# if db already exists wipe it
-if [ -f gtex_v7.db ]; then
-    rm gtex_v7.db
-fi
-
 for idx in `seq 0 $((n - 1))`
 do
     tissue=${tissues[$idx]}
