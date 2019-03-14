@@ -2,7 +2,7 @@ FOCUS aims to fine-map across all observed associations at a risk region. Ideall
 
 There are currently two ways to create a QTL-weight database for FOCUS: 
   1) Training on individual-level data from reference panels 
-  2) Importing from PrediXcan (FUSION is in the works). 
+  2) Importing from PrediXcan or FUSION.
 
 We illustrate how to perform either import below.
 
@@ -14,7 +14,7 @@ Importing weights into a single FOCUS database using multiple [PrediXcan databas
 
     focus import PREDIXCAN_DB_FILE predixcan --tissue TISSUE_TYPE --name GTEx --assay rnaseq --output DB_NAME
     
-Using this command focus will import weights from the `PREDIXCAN_DB_FILE.db` sqlite database file, mark that the weights correspond to `TISSUE_TYPE`, the name of the reference panel is `GTEx` and the original assay was `rnaseq`. This will create a FOCUS-specific sqlite database named`DB_NAME.db`. By default if the `--output DB_NAME` setting matches an existing database, then FOCUS will automatically append models, rather than overwrite.
+Using this command focus will import weights from the `PREDIXCAN_DB_FILE.db` sqlite database file, mark that the weights correspond to `TISSUE_TYPE`, the name of the reference panel is `GTEx` and the original assay was `rnaseq`. This will create a FOCUS-specific sqlite database named`DB_NAME.db`. By default if the `--output DB_NAME` setting matches an existing database, then FOCUS will automatically append models, rather than overwrite. This can be useful to chain together multiple imports to create a single database.
 
 The following script will compile all GTEx-v7 weights into a single database named `gtex_v7.db` (nb: takes ~ 4 hours to run as it is mostly I/O bound):
 ```
@@ -39,4 +39,8 @@ done
 ```
 
 ### Importing from FUSION
-TBD
+Importing weights into a single FOCUS database using multiple [FUSION databases](http://gusevlab.org/projects/fusion/) is equally straightforward. The syntax to import is: 
+
+    focus import FUSION_DB_FILE fusion --tissue TISSUE_TYPE --name NAME --assay ASSAY --output DB_NAME
+    
+Using this command focus will import weights from the `FUSION_DB_FILE.pos` weight-list file, mark that the weights correspond to `TISSUE_TYPE`, the name of the reference panel is `NAME` and the original assay was `ASSAY`. This will create a FOCUS-specific sqlite database named`DB_NAME.db`. By default if the `--output DB_NAME` setting matches an existing database, then FOCUS will automatically append models, rather than overwrite.
