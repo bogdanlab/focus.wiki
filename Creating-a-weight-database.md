@@ -1,13 +1,10 @@
 FOCUS aims to fine-map across all observed associations at a risk region. Ideally this will be done using many prediction models trained across a variety of tissues and assays. In order to perform efficient inference in this setting FOCUS uses a custom database to query all relevant weights at a given risk region.
 
 There are currently two ways to create a QTL-weight database for FOCUS: 
-  1) Training on individual-level data from reference panels 
-  2) Importing from PrediXcan or FUSION.
+  1) Importing from PrediXcan or FUSION.
+  2) Training on individual-level data from reference panels 
 
 We illustrate how to perform either import below.
-
-### Training on individual-level data
-TBD
 
 ### Importing from PrediXcan
 Importing weights into a single FOCUS database using multiple [PrediXcan databases](http://predictdb.org/) is straightforward. The syntax to import is: 
@@ -44,3 +41,6 @@ Importing weights into a single FOCUS database using multiple [FUSION databases]
     focus import FUSION_DB_FILE fusion --tissue TISSUE_TYPE --name NAME --assay ASSAY --output DB_NAME
     
 Using this command focus will import weights from the `FUSION_DB_FILE.pos` weight-list file, mark that the weights correspond to `TISSUE_TYPE`, the name of the reference panel is `NAME` and the original assay was `ASSAY`. This will create a FOCUS-specific sqlite database named`DB_NAME.db`. By default if the `--output DB_NAME` setting matches an existing database, then FOCUS will automatically append models, rather than overwrite.
+
+### Training on individual-level data
+TBD
