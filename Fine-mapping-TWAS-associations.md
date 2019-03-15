@@ -8,7 +8,7 @@ where `SUMSTATS` is the GWAS summary file, `PLINK_REFLD` is the path to PLINK-fo
 
     focus finemap --help
 
-The command to perform tissue-agnostic fine-mapping on chromosome 1 for GWAS summary data `LDL_2010.clean.sumstats.gz` using `1000G.EUR.QC.1` reference genotypes, and `gtex_v7.db` eQTL weights is given as,  
+For example, the command to perform tissue-agnostic fine-mapping on chromosome 1 for GWAS summary data `LDL_2010.clean.sumstats.gz` using `1000G.EUR.QC.1` reference genotypes, and `gtex_v7.db` eQTL weights is given as,  
 
     focus finemap LDL_2010.clean.sumstats.gz 1000G.EUR.QC.1 gtex_v7.db --chr 1 --out LDL_2010.chr1
 
