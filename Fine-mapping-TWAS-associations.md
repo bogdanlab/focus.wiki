@@ -6,7 +6,7 @@ The basic command for fine-mapping is
 
 where `SUMSTATS` is the GWAS summary file, `PLINK_REFLD` is the path to PLINK-formatted genotype data for computing reference LD, and `WEIGHT_DB` is the path to a FOCUS weight database. Help on all the options and functionality can be listed by entering
 
-   focus finemap --help
+    focus finemap --help
 
 The command to perform tissue-agnostic fine-mapping on chromosome 1 for GWAS summary data `LDL_2010.clean.sumstats.gz` using `1000G.EUR.QC.1` reference genotypes, and `gtex_v7.db` eQTL weights is given as,  
 
