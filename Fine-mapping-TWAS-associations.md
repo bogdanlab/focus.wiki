@@ -1,6 +1,14 @@
 The main aim of FOCUS is to fine-map TWAS associations at GWAS risk regions. FOCUS takes as input 1) GWAS summary statistics, 2) reference LD, and 3) eQTL weight database. Given these data, FOCUS can finemap in a tissue-agnostic or tissue-prioritized approach. 
 
-The command to perform tissue-agnostic fine-mapping on chromosome 1 for GWAS summary data `LDL_2010.clean.sumstats.gz` using `1000G.EUR.QC.1` reference LD, and `gtex_v7.db` eQTL weights is given as,  
+The basic command for fine-mapping is
+
+    focus finemap SUMSTATS PLINK_REFLD WEIGHT_DB
+
+where `SUMSTATS` is the GWAS summary file, `PLINK_REFLD` is the path to PLINK-formatted genotype data for computing reference LD, and `WEIGHT_DB` is the path to a FOCUS weight database. Help on all the options and functionality can be listed by entering
+
+   focus finemap --help
+
+The command to perform tissue-agnostic fine-mapping on chromosome 1 for GWAS summary data `LDL_2010.clean.sumstats.gz` using `1000G.EUR.QC.1` reference genotypes, and `gtex_v7.db` eQTL weights is given as,  
 
     focus finemap LDL_2010.clean.sumstats.gz 1000G.EUR.QC.1 gtex_v7.db --chr 1 --out LDL_2010.chr1
 
