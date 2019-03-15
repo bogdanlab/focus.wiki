@@ -2,13 +2,13 @@ The main aim of FOCUS is to fine-map TWAS associations at GWAS risk regions. FOC
 
 The command to perform tissue-agnostic fine-mapping on chromosome 1 for GWAS summary data `LDL_2010.clean.sumstats.gz` using `1000G.EUR.QC.1` reference LD, and `gtex_v7.db` eQTL weights is given as,  
 
-focus finemap LDL_2010.clean.sumstats.gz 1000G.EUR.QC.1 gtex_v7.db --chr 1 --out LDL_2010.chr1
+    focus finemap LDL_2010.clean.sumstats.gz 1000G.EUR.QC.1 gtex_v7.db --chr 1 --out LDL_2010.chr1
 
 This command will scan LDL_2010.clean.sumstats.gz for risk regions and then perform TWAS+fine-mapping using LD estimated from plink-formatted 1000G.EUR.QC.1 and eQTL weights from gtex_v7.db.
 
 To take the tissue-prioritized approach the flag `--tissue TISSUE` is added
 
-focus finemap LDL_2010.clean.sumstats.gz 1000G.EUR.QC.1 gtex_v7.db --chr 1 --tissue LIVER --out LDL_2010.chr1
+    focus finemap LDL_2010.clean.sumstats.gz 1000G.EUR.QC.1 gtex_v7.db --chr 1 --tissue LIVER --out LDL_2010.chr1
 
 We recommend using reference LD from [LDSC](https://data.broadinstitute.org/alkesgroup/LDSCORE/1000G_Phase3_plinkfiles.tgz).
 
