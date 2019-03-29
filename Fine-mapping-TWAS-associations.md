@@ -24,7 +24,24 @@ FOCUS has the ability to generate a figure for each region that contains the pre
 
 The output from the finemap operation is a table:
   
-    TBD
+| Column | Description |
+| ------ | ----------- |
+| ens_gene_id | Ensembl gene ID |
+| ens_tx_id | Ensemble transcript ID |
+| mol_name | Name of the gene/linc/pseudogene |
+| tissue | Tissue the original expression was measured in |
+| ref_name | Name of the QTL reference panel |
+| type | Type of molecular feature (gene, lncRNA, lincRNA, pseudogene) |
+| chrom | Chromosome |
+| tx_start | Transcription start site |
+| tx_stop | Transcription stop site |
+| inference | Inference procedure for model (e.g., LASSO, BSLMM) |
+| cv.R2 | Cross-validation predictive Rsquared |
+| cv.R2.pval | P-value of the Cross-validation |
+| twas_z | Marginal TWAS Z score |
+| pip | Marginal posterior inclusion probability |
+| in_cred_set | Flag indicating whether or not model is included in the credible set |
+| region | Identifier for the genomic region |
 
 We recommend using reference LD from [LDSC](https://data.broadinstitute.org/alkesgroup/LDSCORE/1000G_Phase3_plinkfiles.tgz).
 
