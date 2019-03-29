@@ -1,6 +1,6 @@
 FOCUS aims to fine-map across all observed associations at a risk region. Ideally this will be done using many prediction models trained across a variety of tissues and assays. In order to perform efficient inference in this setting FOCUS uses a custom database to query all relevant weights at a given risk region.
 
-We offer a pre-built database composed of a multiple tissue, multiple eQTL reference panel weights [here](https://uclahs.box.com/s/tk3nv18ohvjxj8g4qsfwjen6vrfme7jb). This database combines GTExv7 weights from PrediXcan with METSIM, NTR, YFS, and CMC weights from FUSION software into a single usable database for FOCUS.
+We offer a pre-built database composed of a multiple tissue, multiple eQTL reference panel weights [here](https://www.dropbox.com/s/ep3dzlqnp7p8e5j/focus.db?dl=0). This database combines GTExv7 weights from PrediXcan with METSIM, NTR, YFS, and CMC weights from FUSION software into a single usable database for FOCUS.
 
 Alternatively, there are two ways to create a custom QTL-weight database for FOCUS: 
   1) Importing from PrediXcan or FUSION.
