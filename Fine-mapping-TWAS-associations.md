@@ -28,5 +28,5 @@ The output from the finemap operation is a table:
 
 We recommend using reference LD from [LDSC](https://data.broadinstitute.org/alkesgroup/LDSCORE/1000G_Phase3_plinkfiles.tgz).
 
-We recommend using a multiple tissue, multiple eQTL reference panel weight database [here](https://uclahs.box.com/s/tk3nv18ohvjxj8g4qsfwjen6vrfme7jb). This combines GTExv7 weights from PrediXcan with METSIM, NTR, YFS, and CMC weights from FUSION software into a single usable database for FOCUS.
+We recommend using a multiple tissue, multiple eQTL reference panel weight database [here](https://www.dropbox.com/s/ep3dzlqnp7p8e5j/focus.db?dl=0). This combines GTExv7 weights from PrediXcan with METSIM, NTR, YFS, and CMC weights from FUSION software into a single usable database for FOCUS.
 
