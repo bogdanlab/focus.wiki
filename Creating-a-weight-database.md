@@ -43,10 +43,10 @@ An example importing from CMC, METSIM, NTR, and YFS from FUSION is given below. 
 ```
 #!/bin/bash
 
-focus import ~/FUSION_WEIGHTS/CMC.BRAIN.RNASEQ.pos --tissue brain_dorsolateral_prefrontal_cortex --name CMC --assay rnaseq --output fusion
-focus import ~/FUSION_WEIGHTS/METSIM.ADIPOSE.RNASEQ.pos --tissue adipose --name METSIM --assay rnaseq --output fusion
-focus import ~/FUSION_WEIGHTS/NTR.BLOOD.RNAARR.pos --tissue blood --name NTR --assay array --output fusion
-focus import ~/FUSION_WEIGHTS/YFS.BLOOD.RNAARR.pos --tissue blood --name YFS --assay array --output fusion
+focus import ~/FUSION_WEIGHTS/CMC.BRAIN.RNASEQ.pos fusion --tissue brain_dorsolateral_prefrontal_cortex --name CMC --assay rnaseq --output fusion
+focus import ~/FUSION_WEIGHTS/METSIM.ADIPOSE.RNASEQ.pos fusion --tissue adipose --name METSIM --assay rnaseq --output fusion
+focus import ~/FUSION_WEIGHTS/NTR.BLOOD.RNAARR.pos fusion --tissue blood --name NTR --assay array --output fusion
+focus import ~/FUSION_WEIGHTS/YFS.BLOOD.RNAARR.pos fusion --tissue blood --name YFS --assay array --output fusion
 ```
 ### Training on individual-level data
 TBD
