@@ -23,7 +23,7 @@ FOCUS has the ability to generate a figure for each region that contains the pre
     focus finemap LDL_2010.clean.sumstats.gz 1000G.EUR.QC.1 gtex_v7.db --chr 1 --tissue LIVER --plot --out LDL_2010.chr1
 
 Here is an example image illustrating the local correlation structure, TWAS p-values, and PIPs for each model
-<img src="https://github.com/bogdanlab/focus/blob/master/example.jpg" width=350>
+<img src="https://github.com/bogdanlab/focus/blob/master/example.png" width=750>
 
 The output from the finemap operation is a table:
   
